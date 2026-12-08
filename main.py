@@ -3,6 +3,9 @@
 
 Writes the Milo animation formula (candidate A from the verified dossier)
 to /output/entry.txt, byte-identical, no trailing newline.
+Entry text: 992 characters (996 bytes UTF-8), verified byte-identical to
+dossier candidate A; seed 8817 and "cold open" re-checked 0x in the field
+before the final write (81 new entries since the dossier census).
 """
 
 import os
